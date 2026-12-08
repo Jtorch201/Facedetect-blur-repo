@@ -71,12 +71,3 @@ python demo.py path/to/photo.jpg
 
 Output: `photo_blurred.png`, plus a report such as `{'n_faces': 1, 'mode': 'blur', 'coverage': 0.035}`.
 
-## Credits
-
-Built by [YOUR NAME] and [PARTNER NAME]. [YOUR NAME] wrote the detection, box and face modules; [PARTNER NAME] wrote the app and the audit. Developed with help from Claude (AI assistant).
-
-Originally a two-person project for AI 2000.
-
-## License
-
-[Choose before publishing. Note that Ultralytics YOLO is AGPL-3.0 and this project depends on it.]
